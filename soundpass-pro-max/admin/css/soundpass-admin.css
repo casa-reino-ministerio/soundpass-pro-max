@@ -1,0 +1,32 @@
+/* SoundPass Pro Max — soundpass-admin.css */
+
+.soundpass-meta-table th {
+    width: 200px;
+    vertical-align: top;
+    padding-top: 12px;
+}
+
+.soundpass-meta-table td input.widefat {
+    max-width: 480px;
+}
+
+/* Columna ID en lista de tracks */
+.column-track_id {
+    width: 60px;
+}
+
+.column-track_id code {
+    font-size: 11px;
+    background: #f0f0f1;
+    padding: 2px 5px;
+    border-radius: 3px;
+}
+
+.column-soundpass_duration {
+    width: 80px;
+}
+
+.column-soundpass_audio {
+    width: 50px;
+    text-align: center;
+}
